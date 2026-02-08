@@ -1,0 +1,29 @@
+# --- data ---
+hh.csv
+*.csv
+data/
+datasets/
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# --- venv ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- tooling / IDE ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- logs ---
+*.log

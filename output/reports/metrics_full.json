@@ -1,0 +1,11 @@
+{
+  "macro_f1": 0.6652394130776824,
+  "weighted_f1": 0.9563258878809267,
+  "n_train": 11753.0,
+  "n_test": 2798.0,
+  "rows_total": 66945.0,
+  "rows_dev": 20665.0,
+  "rows_labeled": 14551.0,
+  "rows_skipped_not_dev": 46280.0,
+  "rows_skipped_no_label": 6114.0
+}
